@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biruk Semaw – Software Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#top">Biruk Semaw</a>
+    <div class="links">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      <button class="icon-btn" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="status"><span class="dot"></span>Open to internships and junior roles</p>
+      <h1>I build clear, dependable software.</h1>
+      <p class="lead">I’m a Software engineering student at Addis Ababa univeristy who enjoys turning messy problems into simple tools. Currently learning web development and working on my first software internship.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="term" role="group" aria-label="Interactive terminal">
+      <div class="term-bar"><i></i><i></i><i></i></div>
+      <div class="term-out" id="out" aria-live="polite">Type a command, or tap one below.
+</div>
+      <label class="term-in"><span>$</span><input id="cmd" autocomplete="off" spellcheck="false" aria-label="Terminal command" placeholder="help"></label>
+      <div class="hints"><button>about</button><button>skills</button><button>projects</button><button>contact</button><button>help</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p>I started programming to automate small chores and stayed for the satisfaction of making something work. I like readable code, good documentation, and teammates who ask questions early.</p>
+      <p>Right now I’m practicing Git workflows, code review, and writing tests. Outside of code I read, play football, and tinker with side projects.</p>
+    </div>
+    <ul class="facts">
+      <li><b>Based in</b><span>Addis Ababa, Ethiopia</span></li>
+      <li><b>Studying</b><span>software enigneering</span></li>
+      <li><b>Focus</b><span>Web development</span></li>
+      <li><b>Languages</b><span>English, Amharic, arabic</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="chip" aria-pressed="true" data-f="all">All</button>
+      <button class="chip" aria-pressed="false" data-f="web">Web</button>
+      <button class="chip" aria-pressed="false" data-f="tool">Tools</button>
+      <button class="chip" aria-pressed="false" data-f="game">Games</button>
+    </div>
+    <div class="grid" id="grid">
+      <article class="card" data-c="web"><h3>Task Board</h3><p>A drag-and-drop to-do board that saves your tasks in the browser and works on phones.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#">View on GitHub</a></article>
+      <article class="card" data-c="tool"><h3>Expense Splitter</h3><p>Splits shared bills between friends and shows who owes whom, with the fewest payments.</p><div class="tags"><span>JavaScript</span><span>Algorithms</span></div><a href="#">View on GitHub</a></article>
+      <article class="card" data-c="web"><h3>Weather Now</h3><p>Shows the forecast for any city with a clean layout that adapts to light and dark mode.</p><div class="tags"><span>HTML</span><span>CSS</span><span>API</span></div><a href="#">View on GitHub</a></article>
+      <article class="card" data-c="game"><h3>Memory Match</h3><p>A card-matching game with a move counter, timer, and three difficulty levels.</p><div class="tags"><span>JavaScript</span><span>CSS</span></div><a href="#">View on GitHub</a></article>
+      <article class="card" data-c="tool"><h3>Markdown Notes</h3><p>A notes app with live Markdown preview and export to a single file.</p><div class="tags"><span>JavaScript</span><span>Parsing</span></div><a href="#">View on GitHub</a></article>
+      <article class="card" data-c="web"><h3>This portfolio</h3><p>Built from scratch with no frameworks, focusing on accessibility and speed.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#">View on GitHub</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Languages</h3><p>JavaScript, Python, HTML, CSS, SQL</p></div>
+      <div><h3>Tools</h3><p>Git, GitHub, linux, VS Code, the command line, Figma</p></div>
+      <div><h3>Practices</h3><p>Code review, writing tests, Agile basics, clear documentation</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Let’s work together</h2>
+      <p>I’m looking for opportunities to learn on a real team. Send me a message and I’ll reply within two days.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:semawbiruk759@gmail.com">Email me</a>
+        <button class="btn" id="copy" type="button">Copy email address</button>
+        <a class="btn" href="#">GitHub</a>
+        <a class="btn" href="#">LinkedIn</a>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Biruk Semaw. Built with HTML, CSS, and JavaScript.</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
